@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "한눈에 보는 [속보]‘헌정사 초유’ 대법원장 탄핵심판 현실화…범여 5당 발의 – 금융·경제 리포트",
+  "datePublished": "2026-12-09T13:33:31+09:00",
+  "dateModified": "2026-12-09T13:33:31+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://segyesignal.example.com/news/한눈에-보는-속보헌정사-초유-대법원장-탄핵심판-현실화범여-5당-발의--금융경제-리포트-20261209"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "jayce's 세계시그널"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "jayce's 세계시그널",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://segyesignal.example.com/logo.png"
+    }
+  },
+  "inLanguage": "ko",
+  "description": "오늘 기준 원달러 환율은(는) 1319.0원으로 집계됐다. [속보]‘헌정사 초유’ 대법원장 탄핵심판 현실화…범여 5당 발의를 주요 공공 경제 지표와 함께 살펴본다. 오늘 원달러 환율은 1달러당 1319.0원으로 마감됐다. 한국은행 기준금리는 3.01%, 소비자물가 상승률은 2.0%로 집계됐다. 코스피는 최근 30영업일 사이 -11.02% 변했다. 오늘 서울 날씨는 흐림, 현재 5°C(최고 7°C·최저 4°C)다.",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://segyesignal.example.com/기사발행물/2026-12-09/이미지/한눈에-보는-속보헌정사-초유-대법원장-탄핵심판-현실화범여-5당-발의--금융경제-리포트-20261209_썸네일.png"
+  }
+}
